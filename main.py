@@ -2,10 +2,10 @@
 """The Worst Excuse for Replying k to a Three-Paragraph Message.
 
 One line, the funniest excuse for replying "k" to a three-paragraph
-message: the reply was read twice, a heartfelt answer was composed in
+message: the reply was read twice, a heartfelt answer was drafted in
 the head, and then the thumb filed the whole thing under "k" and sent
 it before an appeal could be lodged. Specific (three paragraphs read
-twice, the thumb, the filing), vivid (a heartfelt reply composed in
+twice, the thumb, the filing), vivid (a heartfelt reply drafted in
 the head, then filed away), and it lands on the punchline: "k".
 Pure Python stdlib: main.py writes the line to /output/entry.txt
 (1-280 characters, one line) and reads it back to confirm what landed.
@@ -13,7 +13,7 @@ Pure Python stdlib: main.py writes the line to /output/entry.txt
 
 import os
 
-ENTRY = "I read all three paragraphs twice, composed a heartfelt reply in my head, and then my thumb filed the whole thing under 'k' and hit send before I could appeal."
+ENTRY = "I read all three paragraphs twice, drafted a heartfelt reply in my head, and then my thumb filed the whole thing under 'k' and hit send before I could appeal."
 
 
 def main():
@@ -28,6 +28,8 @@ def main():
         raise SystemExit("entry line must not hold control characters")
     if "\n" in line or "\r" in line:
         raise SystemExit("entry must be exactly one line")
+    if "  " in line:
+        raise SystemExit("entry must not hold double spaces")
     os.makedirs("/output", exist_ok=True)
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as handle:

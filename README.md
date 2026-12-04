@@ -6,12 +6,12 @@
 
 One line, the funniest excuse for replying `k` to a three-paragraph message:
 
-> "I read all three paragraphs twice, composed a heartfelt reply in my head,
+> "I read all three paragraphs twice, drafted a heartfelt reply in my head,
 > and then my thumb filed the whole thing under 'k' and hit send before I
 > could appeal."
 
 A deadpan excuse in the voice of someone caught out: the message was read
-twice, a heartfelt reply was composed — and then the thumb filed the whole
+twice, a heartfelt reply was drafted — and then the thumb filed the whole
 thing under "k" and sent it before any appeal could be lodged. Pure Python
 stdlib: `main.py` writes the line to `/output/entry.txt` (1–280 characters,
 one line) and reads it back to confirm what landed.
